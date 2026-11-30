@@ -4,6 +4,12 @@ All notable changes to the ElevenLabs integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-11-30
+
+### Changed
+
+- Maintenance release: dependency and build updates, no functional change.
+
 ## [1.1.0] - 2026-10-26
 
 ### Added
