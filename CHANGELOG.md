@@ -4,6 +4,8 @@ All notable changes to the ElevenLabs integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [1.1.3] - 2027-01-01
+
 ### Security
 
 - The `ws` WebSocket library is updated to 8.23.4, which fixes two denial of
